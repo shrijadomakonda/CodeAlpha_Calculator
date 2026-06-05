@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <section class="calculator" aria-label="Scientific calculator">
+      <div class="topbar">
+        <div class="brand">
+          <h1>Scientific Calculator</h1>
+          <p>Trig, logs, powers, constants, and keyboard input</p>
+        </div>
+        <div class="status">DEG mode</div>
+      </div>
+
+      <div class="display">
+        <div class="history" id="history"></div>
+        <div class="expression" id="expression">0</div>
+        <div class="result" id="result">0</div>
+      </div>
+
+      <div class="keypad">
+        <button class="key-fn" data-action="func" data-value="sin(">sin</button>
+        <button class="key-fn" data-action="func" data-value="cos(">cos</button>
+        <button class="key-fn" data-action="func" data-value="tan(">tan</button>
+        <button class="key-fn" data-action="func" data-value="log(">log</button>
+        <button class="key-fn" data-action="func" data-value="ln(">ln</button>
+
+        <button class="key-fn" data-action="func" data-value="sqrt(">sqrt</button>
+        <button class="key-fn" data-action="func" data-value="(">(</button>
+        <button class="key-fn" data-action="func" data-value=")">)</button>
+        <button class="key-fn" data-action="func" data-value="^">x^y</button>
+        <button class="key-fn" data-action="func" data-value="!">n!</button>
+
+        <button class="key-fn" data-action="const" data-value="pi">pi</button>
+        <button class="key-fn" data-action="const" data-value="e">e</button>
+        <button class="key-fn" data-action="func" data-value="asin(">asin</button>
+        <button class="key-fn" data-action="func" data-value="acos(">acos</button>
+        <button class="key-fn" data-action="func" data-value="atan(">atan</button>
+
+        <button class="key-operator" data-action="clear">AC</button>
+        <button class="key-operator" data-action="delete">DEL</button>
+        <button class="key-operator" data-action="percent">%</button>
+        <button class="key-operator" data-action="operator" data-value="/">/</button>
+        <button class="key-operator" data-action="operator" data-value="*">*</button>
+
+        <button data-action="digit" data-value="7">7</button>
+        <button data-action="digit" data-value="8">8</button>
+        <button data-action="digit" data-value="9">9</button>
+        <button class="key-operator" data-action="operator" data-value="-">-</button>
+        <button class="key-fn" data-action="func" data-value="1/(">1/x</button>
+
+        <button data-action="digit" data-value="4">4</button>
+        <button data-action="digit" data-value="5">5</button>
+        <button data-action="digit" data-value="6">6</button>
+        <button class="key-operator" data-action="operator" data-value="+">+</button>
+        <button class="key-fn" data-action="func" data-value="abs(">abs</button>
+
+        <button data-action="digit" data-value="1">1</button>
+        <button data-action="digit" data-value="2">2</button>
+        <button data-action="digit" data-value="3">3</button>
+        <button class="key-fn" data-action="toggle-sign">+/-</button>
+        <button class="key-accent" data-action="equals">=</button>
+
+        <button class="span-2" data-action="digit" data-value="0">0</button>
+        <button data-action="decimal">.</button>
+        <button class="key-fn" data-action="ans">Ans</button>
+        <button class="key-fn" data-action="func" data-value="exp(">exp</button>
+      </div>
+
+      <div class="footnote">
+        Shortcuts: numbers, operators, Enter, Backspace, and Escape to clear
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
